@@ -15,10 +15,10 @@ shown in the figures, and the MATLAB code that draws the figures from it. All nu
 computed from these series.
 
     replicate_figures.m    draws all figures from the saved results
-    data/paper_data.mat    the series behind Figures 5 to 13 (MATLAB tables and one structure)
+    data/paper_data.mat    the series behind Figures 5 to 13 and A.1 (MATLAB tables and one structure)
     data/robustness.mat    the series behind the Appendix D figures
     data/csv/              the same series as CSV files
-    code/paper_plots.m     Figures 5 to 13
+    code/paper_plots.m     Figures 5 to 13 and A.1
     code/plot_robustness.m Appendix D figures
     figures/               the figures as published
 
@@ -45,6 +45,7 @@ control and quarterly CPI inflation as a decimal; `code/plot_robustness.m` shows
 | 11 | simple_rule_gaps | LRtradeoff_frontier_*, LRtradeoff_historical_* | E-ToTEM |
 | 12 | stab_frontier | var_res | E-ToTEM |
 | 13 | simple_rule_inf_gdp | LRtradeoff_inf_cpi, LRtradeoff_ly | E-ToTEM |
+| A.1 | row_noneng_com_prices | chart19 | G-Cubed |
 | D | robustness_elasticity, robustness_tfp | data/robustness.mat | E-ToTEM |
 
 The E-ToTEM results are for the net-zero 2050 scenario under the estimated historical monetary policy rule, except in

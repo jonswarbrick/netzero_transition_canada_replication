@@ -7,6 +7,6 @@
 
 root = fileparts(mfilename('fullpath'));
 addpath(fullfile(root, 'code'));
-paper_plots(root);         % Figures 5 to 13
+paper_plots(root);         % Figures 5 to 13 and A.1
 plot_robustness(root);     % Appendix D
 fprintf('Figures written to %s\n', fullfile(root, 'figures'));

@@ -1,5 +1,5 @@
 function paper_plots(root)
-% PAPER_PLOTS  Draw the model-based figures of the paper.
+% PAPER_PLOTS  Draw Figures 5 to 13 and Figure A.1 of the paper.
 %
 % Inputs come from data/paper_data.mat. Figures are written as EPS and PDF
 % to figures/.
@@ -401,6 +401,27 @@ h.PaperPosition = opt.plot_size;
 t.Padding = 'compact';
 print(h,'simple_rule_inf_gdp','-r300','-depsc')
 eps2pdf('simple_rule_inf_gdp');
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Figure A.1
+opt.plot_size = [100 100 280 170];
+h = figure;
+t=tiledlayout(1,1,"TileSpacing","compact");
+nexttile; hold on;
+plot(chart19.date,zeros(size(chart19.netzero2050)), 'color', opt.color_zeroline ,'LineWidth',1);
+plot(chart19.date,chart19.netzero2050, 'color', opt.color_2 ,'LineWidth',1.5)
+title('RoW Non-Energy Commodity Prices, \%','Interpreter','latex')
+set( gca , 'FontName','CMU Serif', 'TickLabelInterpreter','latex', 'FontSize'   ,opt.font_size ,  'YAxisLocation', 'right','TitleHorizontalAlignment','left' );
+xaxisproperties= get(gca,'XAxis');xaxisproperties.TickLabelInterpreter = 'latex';
+yaxisproperties= get(gca,'YAxis');yaxisproperties.TickLabelInterpreter = 'latex';
+set(h, 'WindowStyle', 'Normal','Position',opt.plot_size)
+set(findall(gcf,'-property','FontSize'),'FontSize', opt.font_size);
+h.PaperUnits = 'points';
+h.PaperPosition = opt.plot_size;
+t.Padding = 'compact';
+print(h,'row_noneng_com_prices','-r300','-depsc')
+eps2pdf('row_noneng_com_prices');
 
 
 
