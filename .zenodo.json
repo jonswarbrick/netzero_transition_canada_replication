@@ -1,0 +1,20 @@
+{
+  "title": "Replication files for: Macroeconomic Impacts of the Transition to Net Zero in Small Open Economies: A Case Study for Canada",
+  "description": "Output database underlying all figures and results in Dahlhaus et al., Macroeconomic Impacts of the Transition to Net Zero in Small Open Economies: A Case Study for Canada, Journal of Financial Stability, together with the MATLAB code that draws the figures. The E-ToTEM model code cannot be publicly released due to institutional restrictions; see README.md.",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Dahlhaus, Tatjana", "affiliation": "Bank of Canada"},
+    {"name": "Ghosh, Madan", "affiliation": "Carleton University"},
+    {"name": "Joo, Yena", "affiliation": "Bank of Canada"},
+    {"name": "Murchison, Stephen", "affiliation": "Bank of Canada"},
+    {"name": "Nelson, Genevieve", "affiliation": "Bank of England"},
+    {"name": "Lumb, Rachit"},
+    {"name": "Swarbrick, Jonathan", "affiliation": "University of St Andrews"},
+    {"name": "Ueberfeldt, Alexander", "affiliation": "Bank of Canada"},
+    {"name": "Wheesk, Raven", "affiliation": "Bank of Canada"},
+    {"name": "Xie, Yinxi", "affiliation": "Indiana University, Bloomington"},
+    {"name": "Zhang, Yang", "affiliation": "Bank of Canada"}
+  ],
+  "keywords": ["climate change", "net zero", "monetary policy", "DSGE", "Canada", "replication"],
+  "access_right": "open"
+}
