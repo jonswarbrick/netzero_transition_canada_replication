@@ -3,6 +3,8 @@
 Tatjana Dahlhaus, Madan Ghosh, Yena Joo, Stephen Murchison, Genevieve Nelson, Rachit Lumb, Jonathan Swarbrick,
 Alexander Ueberfeldt, Raven Wheesk, Yinxi Xie and Yang Zhang. Journal of Financial Stability, forthcoming.
 
+Archived at Zenodo: https://doi.org/10.5281/zenodo.25251251
+
 Contact: Tatjana Dahlhaus (tdahlhaus@bank-banque-canada.ca). The views expressed are those of the authors and do not
 necessarily reflect those of the Bank of Canada, the Bank of Canada's Governing Council or the Bank of England.
 
